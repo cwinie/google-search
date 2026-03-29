@@ -1,99 +1,289 @@
 <!DOCTYPE html>
-<html lang="en-US">
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <title>Google Search Results</title>
-  <link href="https://fonts.googleapis.com/css?family=Open+Sans" rel="stylesheet">
-  <link href="style/style.css" rel="stylesheet" type="text/css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Alex Morgan — Product Designer crafting thoughtful digital experiences" />
+  <meta property="og:title" content="Alex Morgan — Product Designer" />
+  <meta property="og:description" content="Crafting digital experiences people love to use." />
+  <title>Alex Morgan — Product Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/style.css" />
 </head>
 <body>
-  <div id="header">
-  <div id="logo">
-  <a href="https://www.google.com"><img src="images/google-logo.png" alt="Google
-    logo" width="100px"></a>
-  </div>
-  <form id="search-bar">
-      <input type="text" class="textbox" name="search" value="build this webpage">
-      <button><a href="#"><img src="images/glass-icon.png" alt="Search button icon" width="20px">
-      </a></button>
-  </form>
-  <ul id="nav-top" class="right">
-    <li><a href="#">Apps</a></li>
-    <li><a href="#">Notes</a></li>
-    <li><a href="#">User</a></li>
-  </ul>
-  <ul id="nav-bottom">
-    <li><a href="#">All</a></li>
-    <li><a href="#">Videos</a></li>
-    <li><a href="#">News</a></li>
-    <li><a href="#">Shopping</a></li>
-    <li><a href="#">Maps</a></li>
-    <li><a href="#">More</a></li>
-    <li><a href="#">Settings</a></li>
-    <li><a href="#">Tools</a></li>
-  </ul>
-</div>
-<div id="results">
-  <div class="top-result">
-    <h1>How to build a website?</h1>
-    <h2><strong>1. TO CREATE A WEBSITE WITH WORDPRESS (OR JOOMLA & DRUPAL), USE ONE
-      CLICK INSTALLATION:</strong></h2>
-    <ol>
-      <li>Log in to your hosting account.</li>
-      <li>Go to your control panel.</li>
-      <li>Look for the "WordPress" or "Website" icon.</li>
-      <li>Choose the domain where you want to install your website.</li>
-    </ol>
-    <br>
-    <h2><a href="#">How to Make a Website: Step-by-Step Guide for Beginners</a>
-    </h2>
-    <p class="url">https://websitesetup.org/</p>
-    <p>Search for: <a href="#">How to build a website?</a></p>
-  </div>
-  <div class="result">
-    <h2><a href="#">With zero coding experience, artist building 180 webpages
-    in 180 days</a></h2>
-    <p class="url">https://arstechnica.com/</p>
-    <p>Jul 26, 2013 - One of Jennifer Dewalt's creations, this webpage lets
-      visitors create paintings in ... Build a different website every day for
-      180 consecutive days.</p>
-  </div>
-  <div class="result">
-    <h2><a href="#">Google Homepage</a></h2>
-    <p class="url">https://swatikumar16.github.io/</p>
-    <p>With zero coding experience, artist building 180 webpages . ... days ago,
-      having never done any programming in her life, Jennifer Dewalt built her
-      first webpage.</p>
-  </div>
-  <div class="result">
-    <h2><a href="#">I'm learning to code by building 180 websites in 180 ...
-      - Jennifer Dewalt</a></h2>
-    <p class="url">blog.jenniferdewalt.com/post/.../im-learning-to-code-by-
-      building-180-websites-in/</p>
-    <p>Jul 24, 2013 - Build a different website every day for 180 consecutive
-      days. Every website must be accompanied by a blog post. Any code I write
-      must be ...</p>
-  </div>
-  <div class="result">
-    <h2><a href="#">Squarespace: Build a Website</a></h2>
-    <p class="url">https://squarespace.com/</p>
-    <p>Squarespace is the all-in-one solution for anyone looking to create a
-      beautiful website. Domains, eCommerce, hosting, galleries, analytics, and
-      24/7 support all ...</p>
-  </div>
 
-</div>
-<div id="footer">
-  <p class="footer">Herndon, Virginia - From your search history - <a href="#">Use precise
-  location</a> - <a href="#">Learn more</a></p>
-  <ul class="footer">
-    <li><a href="#">Help</a></li>
-    <li><a href="#">Send feedback</a></li>
-    <li><a href="#">Privacy</a></li>
-    <li><a href="#">Terms</a></li>
-  </ul>
+  <!-- Fixed Three.js canvas — renders behind all content -->
+  <canvas id="hero-canvas"></canvas>
 
-</div>
+  <!-- Fixed navigation -->
+  <nav class="nav" id="nav">
+    <a class="nav__logo" href="#hero">AM.</a>
+    <ul class="nav__links">
+      <li><a href="#work" class="nav__link">Work</a></li>
+      <li><a href="#about" class="nav__link">About</a></li>
+      <li><a href="#contact" class="nav__link">Contact</a></li>
+    </ul>
+  </nav>
 
+  <main>
+
+    <!-- ═══════════ HERO ═══════════ -->
+    <section id="hero" class="section hero">
+      <div class="hero__content">
+        <span class="hero__eyebrow" data-reveal>Product Designer</span>
+        <h1 class="hero__title">
+          <span class="hero__title-line" data-reveal>Crafting</span>
+          <span class="hero__title-line hero__title-line--accent" data-reveal><em>digital</em></span>
+          <span class="hero__title-line" data-reveal>experiences.</span>
+        </h1>
+        <p class="hero__sub" data-reveal>
+          I design products that are simple, purposeful, and built around people.
+        </p>
+        <div class="hero__actions" data-reveal>
+          <a href="#work" class="btn btn--primary">View Work</a>
+          <a href="#about" class="btn btn--ghost">About Me</a>
+        </div>
+      </div>
+
+      <div class="hero__scroll-indicator">
+        <span class="hero__scroll-label">Scroll</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ═══════════ WORK ═══════════ -->
+    <section id="work" class="section work">
+      <div class="section__inner">
+        <div class="section__header" data-reveal>
+          <span class="section__label">Selected Work</span>
+          <h2 class="section__title">Projects I'm proud of</h2>
+        </div>
+
+        <div class="work__grid">
+
+          <article class="work__card" data-reveal data-tilt>
+            <div class="work__card-visual" style="--card-color: #1a1a2e">
+              <div class="work__card-mockup work__card-mockup--finance"></div>
+            </div>
+            <div class="work__card-body">
+              <div class="work__card-meta">
+                <span class="work__card-tag">Mobile App</span>
+                <span class="work__card-tag">Fintech</span>
+              </div>
+              <h3 class="work__card-title">Clarity Finance</h3>
+              <p class="work__card-desc">Redesigned a personal finance app to reduce cognitive load, increasing daily active users by 34%.</p>
+              <a href="#" class="work__card-link">
+                <span>View Case Study</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="work__card" data-reveal data-tilt>
+            <div class="work__card-visual" style="--card-color: #0f1f1a">
+              <div class="work__card-mockup work__card-mockup--health"></div>
+            </div>
+            <div class="work__card-body">
+              <div class="work__card-meta">
+                <span class="work__card-tag">Design System</span>
+                <span class="work__card-tag">Health Tech</span>
+              </div>
+              <h3 class="work__card-title">Pulse Health OS</h3>
+              <p class="work__card-desc">Built a comprehensive design system for a healthcare platform serving 200+ product teams across 3 continents.</p>
+              <a href="#" class="work__card-link">
+                <span>View Case Study</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="work__card" data-reveal data-tilt>
+            <div class="work__card-visual" style="--card-color: #1a1010">
+              <div class="work__card-mockup work__card-mockup--ecommerce"></div>
+            </div>
+            <div class="work__card-body">
+              <div class="work__card-meta">
+                <span class="work__card-tag">Web App</span>
+                <span class="work__card-tag">E-commerce</span>
+              </div>
+              <h3 class="work__card-title">Merchant Studio</h3>
+              <p class="work__card-desc">End-to-end redesign of a merchant dashboard, cutting task completion time from 8 minutes to under 90 seconds.</p>
+              <a href="#" class="work__card-link">
+                <span>View Case Study</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="work__card work__card--wide" data-reveal data-tilt>
+            <div class="work__card-visual" style="--card-color: #0e0e1f">
+              <div class="work__card-mockup work__card-mockup--saas"></div>
+            </div>
+            <div class="work__card-body">
+              <div class="work__card-meta">
+                <span class="work__card-tag">SaaS</span>
+                <span class="work__card-tag">B2B</span>
+                <span class="work__card-tag">0→1</span>
+              </div>
+              <h3 class="work__card-title">Lattice Analytics</h3>
+              <p class="work__card-desc">Led design for a B2B analytics platform from zero to launch, establishing design principles and a scalable component architecture.</p>
+              <a href="#" class="work__card-link">
+                <span>View Case Study</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ ABOUT ═══════════ -->
+    <section id="about" class="section about">
+      <div class="section__inner">
+        <div class="about__grid">
+          <div class="about__text">
+            <span class="section__label" data-reveal>About Me</span>
+            <h2 class="section__title" data-reveal>Design as a craft,<br/><em>not a job.</em></h2>
+            <p class="about__body" data-reveal>
+              I'm Alex Morgan, a product designer based in San Francisco with 7 years of experience across fintech, health tech, and enterprise SaaS. I believe great design is invisible — it removes friction, builds trust, and lets people focus on what matters.
+            </p>
+            <p class="about__body" data-reveal>
+              Before going independent, I led design at two Series B startups and spent three years at a Fortune 500 working on enterprise tooling. I partner closely with engineers and PMs, and I care deeply about the gap between design intent and built reality.
+            </p>
+            <div class="about__stats" data-reveal>
+              <div class="about__stat">
+                <span class="about__stat-value">7+</span>
+                <span class="about__stat-label">Years Experience</span>
+              </div>
+              <div class="about__stat">
+                <span class="about__stat-value">40+</span>
+                <span class="about__stat-label">Products Shipped</span>
+              </div>
+              <div class="about__stat">
+                <span class="about__stat-value">3</span>
+                <span class="about__stat-label">Continents Worked</span>
+              </div>
+            </div>
+          </div>
+          <div class="about__visual" data-reveal>
+            <div class="about__portrait">
+              <div class="about__portrait-inner">
+                <div class="about__portrait-placeholder">
+                  <svg viewBox="0 0 200 200" fill="none">
+                    <circle cx="100" cy="80" r="36" fill="currentColor" opacity="0.15"/>
+                    <path d="M30 180 Q50 120 100 130 Q150 120 170 180" fill="currentColor" opacity="0.1"/>
+                  </svg>
+                </div>
+              </div>
+              <div class="about__portrait-badge">Available for work</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ SKILLS / PROCESS ═══════════ -->
+    <section id="skills" class="section skills">
+      <div class="section__inner">
+        <div class="section__header" data-reveal>
+          <span class="section__label">How I Work</span>
+          <h2 class="section__title">A principled process</h2>
+        </div>
+
+        <div class="skills__process">
+          <div class="skills__step" data-reveal>
+            <span class="skills__step-num">01</span>
+            <div class="skills__step-body">
+              <h3 class="skills__step-title">Discover</h3>
+              <p class="skills__step-desc">Research, interviews, and competitive analysis to understand users and the problem space deeply before touching any interface.</p>
+            </div>
+          </div>
+          <div class="skills__step" data-reveal>
+            <span class="skills__step-num">02</span>
+            <div class="skills__step-body">
+              <h3 class="skills__step-title">Define</h3>
+              <p class="skills__step-desc">Synthesising research into clear problem statements, jobs-to-be-done, and success metrics that align the whole team.</p>
+            </div>
+          </div>
+          <div class="skills__step" data-reveal>
+            <span class="skills__step-num">03</span>
+            <div class="skills__step-body">
+              <h3 class="skills__step-title">Design</h3>
+              <p class="skills__step-desc">Low-fidelity exploration → high-fidelity prototyping → iterative testing. I design in public and ship work in progress.</p>
+            </div>
+          </div>
+          <div class="skills__step" data-reveal>
+            <span class="skills__step-num">04</span>
+            <div class="skills__step-body">
+              <h3 class="skills__step-title">Deliver</h3>
+              <p class="skills__step-desc">Pixel-perfect specs, thorough handoff, and staying engaged through engineering to ensure design integrity in the build.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills__tools" data-reveal>
+          <span class="skills__tools-label">Tools of choice</span>
+          <div class="skills__tools-row">
+            <div class="skills__tool">Figma</div>
+            <div class="skills__tool">Framer</div>
+            <div class="skills__tool">Principle</div>
+            <div class="skills__tool">Maze</div>
+            <div class="skills__tool">Linear</div>
+            <div class="skills__tool">Notion</div>
+            <div class="skills__tool">Miro</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ CONTACT ═══════════ -->
+    <section id="contact" class="section contact">
+      <div class="section__inner">
+        <div class="contact__content">
+          <span class="section__label" data-reveal>Get In Touch</span>
+          <h2 class="contact__title" data-reveal>
+            Let's build<br/><em>something great.</em>
+          </h2>
+          <p class="contact__sub" data-reveal>
+            Open to freelance projects, full-time roles, and interesting conversations.<br/>
+            Response time: usually under 24 hours.
+          </p>
+          <a href="mailto:alex@alexmorgan.design" class="contact__cta" data-reveal>
+            Start a conversation
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </a>
+          <div class="contact__links" data-reveal>
+            <a href="#" class="contact__social-link">LinkedIn</a>
+            <span class="contact__dot">·</span>
+            <a href="#" class="contact__social-link">Dribbble</a>
+            <span class="contact__dot">·</span>
+            <a href="#" class="contact__social-link">Read.cv</a>
+            <span class="contact__dot">·</span>
+            <a href="#" class="contact__social-link">Twitter</a>
+          </div>
+        </div>
+      </div>
+      <div class="contact__footer">
+        <span>© 2026 Alex Morgan</span>
+        <span>San Francisco, CA</span>
+      </div>
+    </section>
+
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
 </body>
 </html>
